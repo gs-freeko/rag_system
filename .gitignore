@@ -1,0 +1,15 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore environment files
+.env
+
+# Ignore large directories
+node_modules/
+*.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+venv/

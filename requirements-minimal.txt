@@ -1,0 +1,13 @@
+# Minimal requirements - smaller download
+# Use this if you have bandwidth concerns
+# Still includes all core functionality
+
+langchain==0.1.14
+pypdf==4.0.1
+faiss-cpu==1.7.4
+sentence-transformers==2.2.2
+streamlit==1.31.1
+requests==2.31.0
+
+# Optional: Uncomment if you need Ollama support
+# Note: Ollama needs to be installed separately from https://ollama.ai
